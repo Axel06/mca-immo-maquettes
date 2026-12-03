@@ -1,6 +1,6 @@
 # Maquettes de page d'accueil, refonte de mcaimmo.fr
 
-Trois maquettes HTML autonomes, créées le 3 décembre 2026, pour proposer à MCA Immo (cabinet de courtage en prêt immobilier à Mouy, Oise) la refonte de son site WordPress actuel (WPBakery + Slider Revolution, pied de page « © 2022 »).
+Quatre maquettes HTML autonomes, créées le 3 décembre 2026, pour proposer à MCA Immo (cabinet de courtage en prêt immobilier à Mouy, Oise) la refonte de son site WordPress actuel (WPBakery + Slider Revolution, pied de page « © 2022 »).
 
 (c) Axel Caron 2026. Proposition non contractuelle. Textes et photos : MCA Immo.
 
@@ -8,11 +8,11 @@ Méthode et structure reprises de Sylvain Caron (page de choix + barre jaune, vo
 
 ## Ouvrir
 
-- `index.html` : page de choix avec les trois aperçus.
+- `index.html` : page de choix avec les quatre aperçus.
 - `maquette-1-repere.html` : fidèle au site actuel, hero photo, quatre engagements, services, simulateur, expertise en 4 points, avis, équipe, rendez-vous, actualités.
 - `maquette-2-simulation.html` : simulateur de mensualité en haut de page, parcours en 4 étapes, services en accordéon, zone d'intervention autour de Mouy, avis.
 - `maquette-3-proximite.html` : locale et affirmée, hero jaune avec carte du cabinet (Mathieu, Aline, adresse, horaires), villes de l'Oise, services en liste, simulateur en bandeau, équipe, avis, actualités. Remplace la version « Duo » (éditoriale, jugée pas du tout adaptée le 03/12).
-- `maquette-4-actuelle.html` (TEST, pas encore sur la page de choix) : look 2026 demandé par Aline, nav flottante, mosaïque de blocs arrondis avec simulateur en direct, avis qui défilent, FAQ balisée pour Google et les IA (FAQPage), Geist + Geist Mono.
+- `maquette-4-actuelle.html` : look 2026 demandé par Aline, nav flottante, mosaïque de blocs arrondis avec simulateur en direct, avis qui défilent, FAQ balisée pour Google et les IA (FAQPage), Geist + Geist Mono.
 
 Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1` affiche tout sans animation.
 
@@ -47,6 +47,6 @@ Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1`
 
 ## Contrôles faits
 
-- Captures à 1440 px et 390 px des trois maquettes et de l'index.
+- Captures à 1440 px et 390 px des quatre maquettes et de l'index.
 - Aucun tiret long dans les fichiers.
 - Formulaires : rien n'est envoyé (message « Maquette : rien n'est envoyé »).

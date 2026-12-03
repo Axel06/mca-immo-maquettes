@@ -12,6 +12,7 @@ Méthode et structure reprises de Sylvain Caron (page de choix + barre jaune, vo
 - `maquette-1-repere.html` : fidèle au site actuel, hero photo, quatre engagements, services, simulateur, expertise en 4 points, avis, équipe, rendez-vous, actualités.
 - `maquette-2-simulation.html` : simulateur de mensualité en haut de page, parcours en 4 étapes, services en accordéon, zone d'intervention autour de Mouy, avis.
 - `maquette-3-proximite.html` : locale et affirmée, hero jaune avec carte du cabinet (Mathieu, Aline, adresse, horaires), villes de l'Oise, services en liste, simulateur en bandeau, équipe, avis, actualités. Remplace la version « Duo » (éditoriale, jugée pas du tout adaptée le 03/12).
+- `maquette-4-actuelle.html` (TEST, pas encore sur la page de choix) : look 2026 demandé par Aline, nav flottante, mosaïque de blocs arrondis avec simulateur en direct, avis qui défilent, FAQ balisée pour Google et les IA (FAQPage), Geist + Geist Mono.
 
 Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1` affiche tout sans animation.
 
@@ -35,7 +36,7 @@ Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1`
 - Taux de concrétisation : 92 % sur l'accueil, 98 % sur « Qui sommes-nous » et « Rachat de prêts ». Les maquettes prennent 98 %, à confirmer.
 - Second numéro incomplet sur la page Rachat de prêts (« 07 86 81 25 » au lieu de « 07 86 77 81 25 »).
 - Loi Pinel présentée comme active alors qu'elle a pris fin le 31/12/2024 : non reprise dans les maquettes.
-- Calculatrice de prêt hors service sur l'accueil.
+- Calculatrice de prêt hors service sur l'accueil : widget Cyberprêt (plugin cyberpret-calculettes) qui affiche « Cette calculatrice n'est plus proposée en intégration » et renvoie vers cyberpret.com, un autre courtier (vérifié le 03/12/2026).
 
 ## Fichiers
 

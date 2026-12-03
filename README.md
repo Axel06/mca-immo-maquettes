@@ -11,14 +11,14 @@ Méthode et structure reprises de Sylvain Caron (page de choix + barre jaune, vo
 - `index.html` : page de choix avec les trois aperçus.
 - `maquette-1-repere.html` : fidèle au site actuel, hero photo, quatre engagements, services, simulateur, expertise en 4 points, avis, équipe, rendez-vous, actualités.
 - `maquette-2-simulation.html` : simulateur de mensualité en haut de page, parcours en 4 étapes, services en accordéon, zone d'intervention autour de Mouy, avis.
-- `maquette-3-duo.html` : éditoriale et humaine, Mathieu et Aline en tête, grande citation client, entrée par profil (« Dites-nous où vous en êtes »), témoignages, actualités.
+- `maquette-3-proximite.html` : locale et affirmée, hero jaune avec carte du cabinet (Mathieu, Aline, adresse, horaires), villes de l'Oise, services en liste, simulateur en bandeau, équipe, avis, actualités. Remplace la version « Duo » (éditoriale, jugée pas du tout adaptée le 03/12).
 
 Paramètres d'adresse : `?nobar=1` masque la barre jaune (captures), `?static=1` affiche tout sans animation.
 
 ## Décisions
 
 - Palette du logo partout : bleu marine `#0a2c4e` et jaune `#ffb600`. Seules la mise en page, les polices et l'ambiance changent.
-- Polices : Poppins (1, proche du site actuel), Archivo + Inter (2), Newsreader + Karla (3).
+- Polices : Poppins (1, proche du site actuel), Archivo + Inter (2), Barlow Condensed + Barlow (3).
 - Le simulateur remplace le bloc « Faire une estimation de votre prêt » du site actuel, qui affiche « Cette calculatrice n'est plus proposée en intégration ». Calcul fait sur la page, sans service extérieur, présenté comme indicatif.
 - Témoignages : vrais avis du site, signés prénom + initiale du nom.
 - Adresse à montrer au client : un mot lié à l'activité, jamais le nom de famille (règle de Sylvain). « MCA » = Mathieu Clara Accompagnement, donc pas de « clara » dans l'adresse.

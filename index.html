@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MCA Immo, quatre visuels pour la refonte du site</title>
+<title>MCA Immo, trois visuels pour la refonte du site</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="author" content="Axel Caron">
 <meta name="copyright" content="Maquettes (c) Axel Caron 2026. Proposition non contractuelle.">
@@ -47,14 +47,13 @@ h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.015em;font-
 .top .sommaire a{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:700;padding:.6rem 1rem .6rem .6rem;border-radius:999px;transition:background .2s}
 .top .sommaire a:hover{background:rgba(255,255,255,.18)}
 .top .sommaire a b{width:30px;height:30px;border-radius:50%;background:var(--corail);color:var(--encre);display:grid;place-items:center;font-family:var(--display)}
-/* eventail de 4 ecrans */
+/* eventail de 3 ecrans */
 .eventail{position:relative;height:420px}
 .eventail figure{position:absolute;border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.15);background:#fff;transition:transform .4s}
 .eventail figure img{width:100%;height:100%;object-fit:cover;object-position:top}
-.eventail .e1{width:54%;height:74%;left:0;top:12%;transform:rotate(-8deg);z-index:1}
-.eventail .e2{width:54%;height:74%;left:15%;top:3%;transform:rotate(-2.5deg);z-index:2}
-.eventail .e3{width:54%;height:74%;left:31%;top:5%;transform:rotate(2.5deg);z-index:3}
-.eventail .e4{width:54%;height:74%;right:0;top:15%;transform:rotate(8deg);z-index:4}
+.eventail .e1{width:58%;height:78%;left:0;top:8%;transform:rotate(-6deg);z-index:1}
+.eventail .e2{width:58%;height:78%;left:21%;top:0;transform:rotate(1deg);z-index:2}
+.eventail .e3{width:58%;height:78%;right:0;top:12%;transform:rotate(7deg);z-index:1}
 .eventail figure:hover{transform:rotate(0) scale(1.04);z-index:5}
 .eventail figcaption{position:absolute;left:12px;bottom:10px;background:var(--encre);color:#fff;font-size:.78rem;font-weight:800;padding:.3rem .7rem;border-radius:999px}
 
@@ -135,20 +134,18 @@ footer .wrap{border-top:1px solid #dfe7ea;padding-top:1.4rem;display:flex;justif
     <div class="hero">
       <div>
         <span class="kicker"><i></i>Refonte du site</span>
-        <h1>Quatre visuels pour la <em>refonte</em> du site</h1>
+        <h1>Trois visuels pour la <em>refonte</em> du site</h1>
         <p class="lead">Même logo, mêmes couleurs bleu marine et jaune, mêmes photos et mêmes textes que le site actuel. Seules la mise en page et l'ambiance changent. La page d'accueil sert de démonstration, le reste du site suivra le visuel retenu. À regarder sur ordinateur et sur téléphone.</p>
         <div class="sommaire">
           <a href="#m1"><b>1</b>Repère</a>
           <a href="#m2"><b>2</b>Simulation</a>
           <a href="#m3"><b>3</b>Proximité</a>
-          <a href="#m4"><b>4</b>Actuelle</a>
         </div>
       </div>
       <div class="eventail" aria-hidden="true">
         <figure class="e1"><img src="apercus/m1.jpg" alt=""><figcaption>1 · Repère</figcaption></figure>
         <figure class="e2"><img src="apercus/m2.jpg" alt=""><figcaption>2 · Simulation</figcaption></figure>
         <figure class="e3"><img src="apercus/m3.jpg" alt=""><figcaption>3 · Proximité</figcaption></figure>
-        <figure class="e4"><img src="apercus/m4.jpg" alt=""><figcaption>4 · Actuelle</figcaption></figure>
       </div>
     </div>
   </div>
@@ -204,21 +201,6 @@ footer .wrap{border-top:1px solid #dfe7ea;padding-top:1.4rem;display:flex;justif
         <div class="ambiance">Ambiance <i style="background:#ffb600"></i><i style="background:#0a2c4e"></i><i style="background:#13212f"></i><i style="background:#fff"></i> jaune franc, bleu marine, titres condensés</div>
       </div>
     </article>
-    <article class="panneau" id="m4">
-      <div class="ecrans">
-        <a class="desk" href="maquette-4-actuelle.html"><div class="chrome"><i></i><i></i><i></i></div><img src="apercus/m4.jpg" alt="Aperçu de la maquette Actuelle sur ordinateur"></a>
-        <a class="mob" href="maquette-4-actuelle.html"><img src="apercus/m4-mobile.jpg" alt="Aperçu de la maquette Actuelle sur téléphone"></a>
-      </div>
-      <div class="txt">
-        <span class="num">04</span>
-        <span class="tag">Maquette 4</span>
-        <h3>Actuelle</h3>
-        <p>La plus moderne, dans les codes des sites de 2026. Une mosaïque de blocs arrondis dès l'arrivée, avec le simulateur en direct, l'équipe, la note des clients et le secteur, puis des avis qui défilent et une foire aux questions.</p>
-        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Menu flottant et mosaïque de blocs en haut de page</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Foire aux questions prête pour Google et les assistants IA</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Formulaire de contact en un clic selon le projet</li></ul>
-        <div class="actions"><a class="btn btn-corail" href="maquette-4-actuelle.html">Ouvrir la maquette <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-        <div class="ambiance">Ambiance <i style="background:#071a2e"></i><i style="background:#ffb600"></i><i style="background:#f3f4f6"></i><i style="background:#fff"></i> gris clair, blocs arrondis, chiffres en police technique</div>
-      </div>
-    </article>
   </div>
 </main>
 
@@ -226,7 +208,7 @@ footer .wrap{border-top:1px solid #dfe7ea;padding-top:1.4rem;display:flex;justif
   <div class="wrap">
     <div class="boite">
       <div>
-        <h2>Ce que les quatre visuels ont en commun</h2>
+        <h2>Ce que les trois visuels ont en commun</h2>
         <p>Le contenu mis en avant est le même partout. C'est la mise en page qui change, pas le message.</p>
         <p class="astuce">Rien n'est envoyé par les formulaires : ce sont des maquettes. Le simulateur, lui, calcule vraiment.</p>
       </div>

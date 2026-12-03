@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette 1, Repère · MCA Immo, courtier en prêt immobilier dans l'Oise</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Axel Caron">
+<meta name="copyright" content="Maquettes (c) Axel Caron 2026. Proposition non contractuelle. Textes et photos : MCA Immo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/barre.css">
+<style>
+:root{--navy:#0a2c4e;--navy-2:#123a63;--jaune:#ffb600;--jaune-l:#fff4d6;--encre:#16212e;--gris:#59636f;--fond:#f5f6f8;--ligne:#e2e6eb;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--encre);background:#fff;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{line-height:1.15;font-weight:700;letter-spacing:-.01em}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:8px;font:inherit;font-weight:600;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(10,44,78,.5)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--jaune);outline-offset:3px}
+.btn-jaune{background:var(--jaune);color:var(--encre)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-ligne{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.trait{display:block;width:44px;height:4px;background:var(--jaune);border-radius:4px;margin-bottom:1rem}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* bandeau infos + en-tete */
+.infos{background:var(--navy);color:#cdd8e4;font-size:.85rem}
+.infos .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.infos a{text-decoration:none}
+.infos b{color:#fff;font-weight:600}
+.entete{background:#fff;position:sticky;top:0;z-index:40;box-shadow:0 1px 0 var(--ligne)}
+.entete .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:80px}
+.logo img{height:48px;width:auto}
+.nav ul{list-style:none;display:flex;gap:.2rem;align-items:center}
+.nav a{text-decoration:none;font-weight:500;font-size:.93rem;padding:.5rem .75rem;border-radius:6px}
+.nav a:hover{background:var(--fond)}
+.nav .btn{margin-left:.6rem;padding:.65rem 1.1rem}
+.nav .btn:hover{background:var(--jaune)}
+.burger{display:none;border:2px solid var(--navy);background:#fff;border-radius:8px;padding:.45rem .9rem;font:inherit;font-weight:600;color:var(--navy)}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero .photo{position:absolute;inset:0 0 0 38%;}
+.hero .photo img{width:100%;height:100%;object-fit:cover;object-position:right center}
+.hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(10,44,78,.75) 30%,rgba(10,44,78,.1) 70%)}
+.hero .wrap{position:relative;z-index:1;padding:5.5rem 0 6.5rem}
+.hero .lieu{display:inline-flex;gap:.5rem;align-items:center;background:rgba(255,182,0,.16);color:var(--jaune);font-weight:600;font-size:.85rem;padding:.35rem .8rem;border-radius:999px}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.5rem);max-width:17ch;margin:1.1rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--jaune)}
+.hero p{color:#d4dee9;max-width:48ch;font-size:1.08rem}
+.hero .actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.note-hero{display:flex;align-items:center;gap:.8rem;margin-top:2.2rem;font-size:.92rem;color:#d4dee9}
+.note-hero .etoiles{color:var(--jaune);letter-spacing:2px;font-size:1.05rem}
+.note-hero b{color:#fff}
+
+/* engagements */
+.engagements{margin-top:-3rem;position:relative;z-index:2}
+.engagements ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:var(--r);box-shadow:0 24px 60px -30px rgba(10,44,78,.45);overflow:hidden}
+.engagements li{padding:1.5rem 1.4rem;border-right:1px solid var(--ligne)}
+.engagements li:last-child{border-right:0}
+.engagements b{display:block;font-weight:600;color:var(--navy);margin-bottom:.3rem}
+.engagements b::before{content:"";display:inline-block;width:10px;height:10px;background:var(--jaune);border-radius:2px;margin-right:.55rem;transform:rotate(45deg)}
+.engagements span{font-size:.9rem;color:var(--gris)}
+
+section{padding:5.5rem 0}
+.tete{max-width:680px;margin-bottom:2.6rem}
+.tete.centre{text-align:center;margin-inline:auto}
+.tete.centre .trait{margin-inline:auto}
+.tete h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:.6rem}
+.tete p{color:var(--gris)}
+
+/* services */
+.services .grille{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.svc{border:1px solid var(--ligne);border-radius:var(--r);padding:1.8rem 1.5rem;display:flex;flex-direction:column;gap:.7rem;text-decoration:none;background:#fff;transition:border-color .2s,transform .2s}
+.svc:hover{border-color:var(--jaune);transform:translateY(-4px)}
+.svc .ico{width:52px;height:52px;border-radius:12px;background:var(--jaune-l);display:grid;place-items:center;color:var(--navy)}
+.svc .ico svg{width:26px;height:26px}
+.svc h3{font-size:1.15rem;color:var(--navy)}
+.svc p{font-size:.92rem;color:var(--gris)}
+.svc span{margin-top:auto;font-weight:600;font-size:.9rem;color:var(--navy)}
+
+/* estimation */
+.estimation{background:var(--navy);color:#fff}
+.estimation .grille{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+.estimation h2{font-size:clamp(1.8rem,3.2vw,2.5rem)}
+.estimation h2 em{font-style:normal;color:var(--jaune)}
+.estimation p{color:#c9d5e2;margin:.9rem 0 1.4rem}
+.calc{background:#fff;color:var(--encre);border-radius:18px;padding:1.8rem}
+.calc label{display:block;margin-bottom:1.2rem;font-weight:500;font-size:.92rem}
+.calc label span{float:right;font-weight:700;color:var(--navy)}
+.calc input[type=range]{width:100%;accent-color:var(--jaune);margin-top:.5rem}
+.calc .resultat{display:flex;justify-content:space-between;align-items:end;gap:1rem;border-top:1px solid var(--ligne);padding-top:1.1rem;margin-top:.4rem}
+.calc .resultat b{font-size:2.2rem;color:var(--navy);line-height:1}
+.calc .resultat small{color:var(--gris);font-size:.82rem;display:block}
+.calc .mention{font-size:.78rem;color:var(--gris);margin-top:.8rem}
+
+/* expertise */
+.etapes{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;position:relative}
+.etapes::before{content:"";position:absolute;left:12%;right:12%;top:27px;height:2px;background:var(--ligne)}
+.etape{text-align:center;position:relative}
+.etape .n{width:56px;height:56px;border-radius:50%;background:var(--jaune);display:grid;place-items:center;font-weight:700;font-size:1.3rem;margin:0 auto 1rem;box-shadow:0 0 0 8px #fff}
+.etape h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.5rem;color:var(--navy)}
+.etape p{font-size:.9rem;color:var(--gris)}
+
+/* chiffres + avis */
+.avis{background:var(--fond)}
+.chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:3rem}
+.chiffre{background:#fff;border-radius:var(--r);padding:1.5rem;text-align:center}
+.chiffre b{display:block;font-size:2.4rem;color:var(--navy);line-height:1.1}
+.chiffre span{font-size:.9rem;color:var(--gris)}
+.temoins{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.2rem}
+.temoin{background:#fff;border-radius:var(--r);padding:1.6rem;display:flex;flex-direction:column;gap:.8rem}
+.temoin .etoiles{color:var(--jaune);letter-spacing:2px}
+.temoin p{font-size:.95rem}
+.temoin footer{margin-top:auto;font-size:.85rem;color:var(--gris)}
+.temoin footer b{color:var(--encre)}
+.lien-avis{text-align:center;margin-top:2rem}
+
+/* equipe */
+.equipe .grille{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.duo figure{border-radius:var(--r);overflow:hidden;background:var(--fond)}
+.duo img{width:100%;height:auto}
+.duo figcaption{padding:.8rem 1rem;font-size:.88rem;color:var(--gris)}
+.duo figcaption b{display:block;color:var(--navy);font-size:1rem}
+.equipe p{color:var(--gris);margin-bottom:1rem}
+.equipe ul{list-style:none;display:grid;gap:.5rem;margin:1.2rem 0 1.6rem}
+.equipe li{padding-left:1.6rem;position:relative}
+.equipe li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;background:var(--jaune);transform:rotate(45deg)}
+
+/* rendez-vous */
+.rdv{background:var(--navy);color:#fff}
+.rdv .grille{display:grid;grid-template-columns:1fr 1.1fr;gap:3.5rem}
+.rdv h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:.8rem}
+.rdv p{color:#c9d5e2}
+.rdv dl{margin-top:1.8rem;display:grid;gap:1rem}
+.rdv dt{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--jaune);font-weight:600}
+.rdv dd a{text-decoration:none;font-weight:600}
+.rdv form{background:#fff;border-radius:18px;padding:1.8rem;color:var(--encre);display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.rdv label{display:grid;gap:.3rem;font-size:.85rem;font-weight:500;color:var(--gris)}
+.rdv input,.rdv select{font:inherit;padding:.8rem .9rem;border:1.5px solid var(--ligne);border-radius:8px;background:var(--fond);width:100%;color:var(--encre)}
+.rdv .plein{grid-column:1/-1}
+.rdv .btn{justify-content:center}
+.merci{background:var(--jaune-l);border-radius:8px;padding:.8rem 1rem;font-weight:600;color:var(--navy)}
+
+/* actus */
+.actus .grille{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.actu{border:1px solid var(--ligne);border-radius:var(--r);overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.actu img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.actu div{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.actu h3{font-size:1.05rem;color:var(--navy)}
+.actu p{font-size:.9rem;color:var(--gris)}
+.actu span{margin-top:auto;font-weight:600;font-size:.88rem}
+
+.pied{background:#071f38;color:#b8c6d6;padding:3.5rem 0 1.5rem;font-size:.9rem}
+.pied .grille{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.5rem}
+.pied img{height:40px;width:auto;background:#fff;padding:6px 10px;border-radius:8px;margin-bottom:1rem}
+.pied h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;font-weight:600}
+.pied ul{list-style:none;display:grid;gap:.35rem}
+.pied a{text-decoration:none}
+.pied a:hover{color:#fff}
+.pied .bas{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+
+@media(max-width:1024px){
+  .engagements ul,.services .grille,.chiffres{grid-template-columns:1fr 1fr}
+  .engagements li:nth-child(2){border-right:0}
+  .engagements li:nth-child(-n+2){border-bottom:1px solid var(--ligne)}
+  .estimation .grille,.equipe .grille,.rdv .grille{grid-template-columns:1fr}
+  .etapes{grid-template-columns:1fr 1fr;row-gap:2.4rem}
+  .etapes::before{display:none}
+  .temoins,.actus .grille{grid-template-columns:1fr}
+  .pied .grille{grid-template-columns:1fr 1fr}
+  .hero .photo{inset:0}
+  .hero .photo::after{background:linear-gradient(90deg,var(--navy) 0%,rgba(10,44,78,.82) 60%,rgba(10,44,78,.5) 100%)}
+}
+@media(max-width:860px){
+  .burger{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:80px;background:#fff;padding:1rem 20px 1.4rem;display:none;box-shadow:0 20px 30px -20px rgba(0,0,0,.3)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch}
+  .nav .btn{margin:.5rem 0 0;justify-content:center}
+  .infos .adresse{display:none}
+}
+@media(max-width:600px){
+  .hero .wrap{padding:3.5rem 0 5.5rem}
+  .engagements ul,.services .grille,.etapes{grid-template-columns:1fr}
+  .engagements li{border-right:0;border-bottom:1px solid var(--ligne)}
+  .engagements li:last-child{border-bottom:0}
+  .chiffre b{font-size:2rem}
+  section{padding:4rem 0}
+  .rdv form{grid-template-columns:1fr;padding:1.3rem}
+  .pied .grille{grid-template-columns:1fr}
+  .logo img{height:40px}
+}
+</style>
+</head>
+<body>
+<!--BARRE--><div class="barre-maq" role="navigation" aria-label="Navigation entre les maquettes"><a class="retour" href="index.html">&#8592; <span class="mot">Voir les</span> 3 visuels</a><div class="onglets"><a href="maquette-1-repere.html" class="actif" aria-current="page"><b>1</b><span>Repère</span></a><a href="maquette-2-simulation.html"><b>2</b><span>Simulation</span></a><a href="maquette-3-duo.html"><b>3</b><span>Duo</span></a></div><div class="fleches"><a href="maquette-3-duo.html" title="Maquette précédente" aria-label="Maquette précédente">&#8249;</a><a href="maquette-2-simulation.html" title="Maquette suivante" aria-label="Maquette suivante">&#8250;</a></div></div><!--/BARRE-->
+
+<div class="infos">
+  <div class="wrap">
+    <span class="adresse">28 rue des Caves, 60250 Mouy · Uniquement sur rendez-vous</span>
+    <span><a href="tel:+33640114481"><b>06 40 11 44 81</b></a> · <a href="mailto:mcaimmo@gmail.com">mcaimmo@gmail.com</a></span>
+  </div>
+</div>
+<header class="entete">
+  <div class="wrap">
+    <a class="logo" href="#"><img src="assets/img/logo.png" alt="MCA Immo, cabinet de courtage"></a>
+    <button class="burger" aria-expanded="false" aria-controls="nav1">Menu</button>
+    <nav class="nav" id="nav1" aria-label="Menu principal">
+      <ul>
+        <li><a href="#services">Nos services</a></li>
+        <li><a href="#equipe">Qui sommes-nous ?</a></li>
+        <li><a href="#avis">Témoignages</a></li>
+        <li><a href="#actus">Actualités</a></li>
+        <li><a class="btn btn-navy" href="#rdv">Prendre rendez-vous</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="photo"><img src="assets/img/signature.jpg" alt="Signature d'un dossier de prêt MCA Immo"></div>
+  <div class="wrap">
+    <span class="lieu">Courtier prêt immobilier à Mouy, dans l'Oise (60)</span>
+    <h1>Concrétisez votre projet immobilier <em>en toute sérénité.</em></h1>
+    <p>Depuis plus de 10 ans, MCA Immo est le partenaire privilégié des futurs propriétaires à Mouy, Clermont-de-l'Oise, Liancourt, Creil, Beauvais et dans tout le département de l'Oise.</p>
+    <div class="actions"><a class="btn btn-jaune" href="#estimation">Estimer mon prêt gratuitement</a><a class="btn btn-ligne" href="tel:+33640114481">06 40 11 44 81</a></div>
+    <div class="note-hero"><span class="etoiles" aria-hidden="true">★★★★★</span><span><b>5 sur 5</b>, basé sur 267 avis</span></div>
+  </div>
+</section>
+
+<div class="engagements">
+  <div class="wrap">
+    <ul>
+      <li class="reveal"><b>Expertise locale</b><span>Une parfaite connaissance du marché immobilier de l'Oise et de ses réseaux bancaires.</span></li>
+      <li class="reveal"><b>Financement sur mesure</b><span>Recherche active du prêt immobilier au meilleur taux, adapté à votre profil.</span></li>
+      <li class="reveal"><b>Accompagnement global</b><span>De la recherche de biens et du montage du dossier jusqu'au déblocage des fonds.</span></li>
+      <li class="reveal"><b>Solutions diversifiées</b><span>Prêt immobilier, défiscalisation immobilière et rachat de crédits.</span></li>
+    </ul>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="tete reveal"><span class="trait"></span><h2>Nos services</h2><p>Un accompagnement professionnel pour les particuliers.</p></div>
+    <div class="grille">
+      <a class="svc reveal" href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><h3>Crédit immobilier</h3><p>Un premier achat ? Un investissement locatif ? MCA Immo vous accompagne et vous conseille pour trouver la meilleure solution de financement à votre projet.</p><span>En savoir plus ›</span></a>
+      <a class="svc reveal" href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></span><h3>Rachat de crédits</h3><p>Vous avez acheté un bien immobilier il y a quelques années et souhaitez profiter des conditions actuelles ?</p><span>En savoir plus ›</span></a>
+      <a class="svc reveal" href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><h3>Recherche de biens</h3><p>Achat ou location : notre équipe et plus de 40 agents immobiliers partenaires vous aident à trouver le bien idéal.</p><span>En savoir plus ›</span></a>
+      <a class="svc reveal" href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><h3>Défiscalisation</h3><p>Spécialisé en prêt immobilier, le cabinet a naturellement développé une expertise sur le conseil en défiscalisation immobilière.</p><span>En savoir plus ›</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="estimation" id="estimation">
+  <div class="wrap grille">
+    <div class="reveal">
+      <span class="trait"></span>
+      <h2>Vous souhaitez emprunter et avoir une estimation <em>gratuite</em> ?</h2>
+      <p>Faites une première simulation de votre mensualité, puis confiez-nous votre projet : nous le présentons à nos partenaires bancaires pour obtenir les meilleures conditions de financement.</p>
+      <a class="btn btn-jaune" href="#rdv">Demander mon étude gratuite</a>
+    </div>
+    <div class="calc reveal" data-calc>
+      <label>Montant emprunté <span data-val="montant"></span><input type="range" name="montant" min="50000" max="600000" step="5000" value="200000"></label>
+      <label>Durée <span data-val="duree"></span><input type="range" name="duree" min="7" max="25" step="1" value="25"></label>
+      <label>Taux (hors assurance) <span data-val="taux"></span><input type="range" name="taux" min="2" max="5" step="0.05" value="3.3"></label>
+      <div class="resultat"><div><small>Mensualité estimée</small><b data-mensu></b></div><div style="text-align:right"><small>Coût des intérêts</small><strong data-cout></strong></div></div>
+      <p class="mention">Simulation indicative, hors assurance et frais. Votre taux réel dépend de votre profil.</p>
+    </div>
+  </div>
+</section>
+
+<section class="expertise">
+  <div class="wrap">
+    <div class="tete centre reveal"><span class="trait"></span><h2>Notre expertise pour votre accompagnement</h2></div>
+    <div class="etapes">
+      <div class="etape reveal"><div class="n">1</div><h3>Écoute</h3><p>Notre équipe prend en charge votre projet dans sa globalité, avec notre réseau d'agents immobiliers partenaires pour la recherche du bien.</p></div>
+      <div class="etape reveal"><div class="n">2</div><h3>Expérience</h3><p>Un accompagnement clé en main, ciblé selon votre projet : résidence principale, secondaire ou investissement locatif.</p></div>
+      <div class="etape reveal"><div class="n">3</div><h3>Professionnalisme</h3><p>Fort de 10 ans passés au sein des grandes banques nationales, MCA Immo prend en charge toutes vos interrogations.</p></div>
+      <div class="etape reveal"><div class="n">4</div><h3>Résultat</h3><p>Nous suivons de près votre dossier : 98 % de concrétisation des dossiers envoyés à nos partenaires bancaires.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="avis" id="avis">
+  <div class="wrap">
+    <div class="chiffres">
+      <div class="chiffre reveal"><b>17</b><span>années d'expertise (10 en courtage, 7 en banque)</span></div>
+      <div class="chiffre reveal"><b>2</b><span>pros à votre service</span></div>
+      <div class="chiffre reveal"><b>98 %</b><span>taux de concrétisation</span></div>
+      <div class="chiffre reveal"><b>5/5</b><span>sur 267 avis</span></div>
+    </div>
+    <div class="tete reveal"><span class="trait"></span><h2>Ils nous ont fait confiance</h2></div>
+    <div class="temoins">
+      <blockquote class="temoin reveal"><span class="etoiles">★★★★★</span><p>« Notre dossier a été particulièrement mouvementé et complexe, mais Mathieu a toujours été présent à nos côtés. Disponible, pédagogue, rassurant et toujours sympathique. »</p><footer><b>Famille R.</b> · octobre 2026</footer></blockquote>
+      <blockquote class="temoin reveal"><span class="etoiles">★★★★★</span><p>« Un grand merci à Aline qui a su me guider, me soutenir tout au long de mon nouveau projet de vie. Sérieuse, disponible, réactive et tout cela avec bienveillance. »</p><footer><b>Sabrina D.</b> · juin 2026</footer></blockquote>
+      <blockquote class="temoin reveal"><span class="etoiles">★★★★★</span><p>« Professionnel, disponible et toujours à l'écoute, il a su nous guider à chaque étape avec beaucoup de bienveillance et de pédagogie. »</p><footer><b>Nathanaelle &amp; Camille</b> · juin 2026</footer></blockquote>
+    </div>
+    <div class="lien-avis"><a class="btn btn-navy" href="#">Lire tous les témoignages</a></div>
+  </div>
+</section>
+
+<section class="equipe" id="equipe">
+  <div class="wrap grille">
+    <div class="duo reveal">
+      <figure><img src="assets/img/mathieu.jpg" alt="Mathieu Clara, courtier MCA Immo" loading="lazy"><figcaption><b>Mathieu Clara</b>Fondateur, courtier</figcaption></figure>
+      <figure><img src="assets/img/aline.jpg" alt="Aline Effroy, courtière MCA Immo" loading="lazy"><figcaption><b>Aline Effroy</b>Courtière</figcaption></figure>
+    </div>
+    <div class="reveal">
+      <span class="trait"></span>
+      <h2 style="font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:1rem">Qui sommes-nous ?</h2>
+      <p>Installés depuis 2015 à Mouy, à seulement 10 km de Clermont, 15 km de Creil et 25 km de Beauvais, nos experts en financement vous accompagnent dans tout le département de l'Oise.</p>
+      <p>Résidence principale, secondaire, investissement locatif ou construction : nous sommes à vos côtés à chaque étape.</p>
+      <ul>
+        <li>Recherche du bien et montage du dossier</li>
+        <li>Négociation du meilleur financement auprès de nos partenaires bancaires locaux</li>
+        <li>Délégation d'assurance emprunteur pour optimiser votre coût global</li>
+      </ul>
+      <a class="btn btn-navy" href="#">Découvrir l'équipe</a>
+    </div>
+  </div>
+</section>
+
+<section class="rdv" id="rdv">
+  <div class="wrap grille">
+    <div class="reveal">
+      <span class="trait"></span>
+      <h2>Pour un rendez-vous ?</h2>
+      <p>Confiez-nous votre projet, vos attentes et vos exigences. Nous vous recontactons pour fixer un rendez-vous.</p>
+      <dl>
+        <div><dt>Téléphone</dt><dd><a href="tel:+33640114481">06 40 11 44 81</a></dd></div>
+        <div><dt>Cabinet</dt><dd>28 rue des Caves, 60250 Mouy</dd></div>
+        <div><dt>Horaires, uniquement sur rendez-vous</dt><dd>Lundi au samedi : 9h-12h et 14h-19h</dd></div>
+      </dl>
+    </div>
+    <form class="reveal" data-maquette>
+      <label class="plein">Votre projet<select><option>Crédits prêts immobiliers</option><option>Rachat de prêts</option><option>Défiscalisation immobilière</option><option>Recherche de biens immobiliers</option><option>Autres</option></select></label>
+      <label>Nom et prénom<input type="text" autocomplete="name"></label>
+      <label>Téléphone<input type="tel" autocomplete="tel"></label>
+      <label class="plein">Adresse mail<input type="email" autocomplete="email"></label>
+      <button class="btn btn-jaune plein" type="submit">Envoyer ma demande</button>
+      <p class="merci plein" hidden>Merci, votre demande est bien notée. (Maquette : rien n'est envoyé.)</p>
+    </form>
+  </div>
+</section>
+
+<section class="actus" id="actus">
+  <div class="wrap">
+    <div class="tete reveal"><span class="trait"></span><h2>Nos dernières actualités</h2></div>
+    <div class="grille">
+      <a class="actu reveal" href="#"><img src="assets/img/actu-taux-usure.jpg" alt="" loading="lazy"><div><h3>Le taux d'usure : pourquoi bloque-t-il certains projets ?</h3><p>C'est le taux maximum auquel une banque peut vous prêter. Aujourd'hui, il peut directement impacter votre projet immobilier.</p><span>Lire plus ›</span></div></a>
+      <a class="actu reveal" href="#"><img src="assets/img/dossier.jpg" alt="" loading="lazy"><div><h3>Hausse des taux en avril 2025 : pourquoi ça grimpe ?</h3><p>Après 14 mois de baisse, les taux augmentent de 0,10 à 0,40 point selon les banques, à cause de la remontée de l'OAT.</p><span>Lire plus ›</span></div></a>
+      <a class="actu reveal" href="#"><img src="assets/img/actu-endettement.jpg" alt="" loading="lazy"><div><h3>Vers un allégement du taux d'endettement de 35 % ?</h3><p>La Cour de cassation a admis un taux d'endettement de 65 % si le « reste à vivre » atteint 3 000 € par mois.</p><span>Lire plus ›</span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div class="wrap">
+    <div class="grille">
+      <div><img src="assets/img/logo.png" alt="MCA Immo"><p>Courtier prêt immobilier à Mouy, Clermont-sur-Oise, Beauvais. Cabinet de courtage pour vos négociations de prêt et rachats de prêt dans toute l'Oise.</p></div>
+      <div><h4>Prestations</h4><ul><li><a href="#">Crédits prêts immobiliers</a></li><li><a href="#">Rachats de prêts</a></li><li><a href="#">Recherche de biens</a></li><li><a href="#">Défiscalisation</a></li></ul></div>
+      <div><h4>Horaires</h4><ul><li>Uniquement sur rendez-vous</li><li>Lundi au samedi</li><li>9h-12h et 14h-19h</li><li>Dimanche : fermé</li></ul></div>
+      <div><h4>Contact</h4><ul><li>28 rue des Caves</li><li>60250 Mouy</li><li><a href="tel:+33640114481">06 40 11 44 81</a></li><li><a href="mailto:mcaimmo@gmail.com">mcaimmo@gmail.com</a></li></ul></div>
+    </div>
+    <div class="bas"><span>© 2026 MCA Immo</span><span><a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></span></div>
+  </div>
+</footer>
+<script src="assets/commun.js"></script>
+</body>
+</html>

@@ -35,7 +35,20 @@ h1,h2,h3{font-family:var(--titre);font-weight:800;font-stretch:112%;line-height:
 .entete .droite{display:flex;gap:.6rem;align-items:center}
 .pill-tel{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;text-decoration:none;padding:.6rem 1rem;border-radius:999px;border:1.5px solid var(--encre)}
 .pill-tel svg{width:16px;height:16px}
+.pill-tel,.simu .res b{white-space:nowrap}
 .entete .btn{padding:.65rem 1.1rem}
+
+.entete{position:relative}
+.nav ul{list-style:none;display:flex;gap:1.5rem;align-items:center}
+.nav a{text-decoration:none;font-weight:600;font-size:.97rem}
+.nav a:hover{text-decoration:underline;text-decoration-color:var(--jaune,#ffb600);text-decoration-thickness:3px;text-underline-offset:6px}
+.burger{display:none;background:transparent;border:1.5px solid var(--encre);border-radius:999px;padding:.5rem .95rem;font:inherit;font-weight:700;cursor:pointer;color:var(--encre)}
+@media(max-width:1100px){
+  .burger{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:84px;background:#fff;padding:1rem 20px 1.4rem;display:none;z-index:30;box-shadow:0 18px 30px -20px rgba(0,0,0,.35)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:flex-start;gap:1rem}
+}
 
 /* hero + simulateur */
 .hero{padding:2.5rem 0 4.5rem}
@@ -152,7 +165,9 @@ footer.pied a{text-decoration:none}
 }
 @media(max-width:640px){
   .entete .btn{display:none}
-  .pill-tel{padding:.5rem .8rem;font-size:.9rem}
+  .pill-tel{padding:.45rem .7rem;font-size:.85rem;gap:.35rem}
+  .burger{padding:.45rem .8rem;font-size:.9rem}
+  .logo img{height:32px}
   .logo img{height:36px}
   .hero{padding:1.5rem 0 3.5rem}
   .simu{padding:1.4rem;border-radius:22px}
@@ -175,7 +190,18 @@ footer.pied a{text-decoration:none}
 <header class="entete">
   <div class="wrap">
     <a class="logo" href="#"><img src="assets/img/logo.png" alt="MCA Immo, cabinet de courtage"></a>
+    <nav class="nav" id="nav2" aria-label="Menu principal">
+      <ul>
+        <li><a href="#simulation">Simulation</a></li>
+        <li><a href="#parcours">Votre parcours</a></li>
+        <li><a href="#services">Nos services</a></li>
+        <li><a href="#zone">Secteur</a></li>
+        <li><a href="#avis">Avis clients</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
     <div class="droite">
+      <button class="burger" aria-expanded="false" aria-controls="nav2">Menu</button>
       <a class="pill-tel" href="tel:+33640114481"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>06 40 11 44 81</a>
       <a class="btn btn-noir" href="#contact">Prendre rendez-vous</a>
     </div>
@@ -211,7 +237,7 @@ footer.pied a{text-decoration:none}
   </div>
 </section>
 
-<section class="parcours">
+<section class="parcours" id="parcours">
   <div class="wrap">
     <div class="tete reveal"><h2>De la recherche du bien au financement.</h2><p>Notre service vous accompagne à chaque étape, avec un seul interlocuteur du début à la fin.</p></div>
     <div class="chemin">
@@ -228,7 +254,7 @@ footer.pied a{text-decoration:none}
   </div>
 </section>
 
-<section class="services">
+<section class="services" id="services">
   <div class="wrap">
     <div class="tete reveal"><h2>Nos services.</h2><p>Un accompagnement professionnel pour les particuliers.</p></div>
     <div class="grille">
@@ -243,7 +269,7 @@ footer.pied a{text-decoration:none}
   </div>
 </section>
 
-<section class="zone">
+<section class="zone" id="zone">
   <div class="wrap grille">
     <div class="reveal">
       <div class="tete" style="display:block;margin-bottom:0"><h2>Installés à Mouy depuis 2015.</h2><p style="margin-top:1rem">À seulement 10 km de Clermont, 15 km de Creil et 25 km de Beauvais, nos experts en financement vous accompagnent dans tout le département de l'Oise.</p></div>
@@ -261,7 +287,7 @@ footer.pied a{text-decoration:none}
   </div>
 </section>
 
-<section class="avis">
+<section class="avis" id="avis">
   <div class="wrap">
     <div class="note-globale reveal">
       <div><div class="big">5<small>/5</small></div><div class="etoiles" aria-hidden="true">★★★★★</div><p style="color:var(--gris)">basé sur 267 avis</p></div>
